@@ -1,0 +1,12 @@
+opencv-python
+mediapipe
+pyautogui
+pygetwindow
+pycaw
+comtypes
+pywin32
+psutil
+pyperclip
+pynput
+pillow
+pytesseract
